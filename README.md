@@ -76,7 +76,7 @@ Platforms that support skills today, plus ready-to-use skill catalogs.
 
 ### Ready-to-Use Skill Libraries
 
-- [SocialMediaScraper Skills](https://github.com/aistudio12/socialmediascraper-skills) - MIT licensed SKILL.md workflows for social media research that require customer authorization and prepaid API balance for data operations.
+- [SocialMediaScraper Skills](https://github.com/aistudio12/socialmediascraper-skills) - 20 MIT-licensed workflows for source-backed social media research; data operations require customer authorization and prepaid API balance. [Website/docs](https://socialmediascraper.org/docs/).
 
 #### Top Picks
 
