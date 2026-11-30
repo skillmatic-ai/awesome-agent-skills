@@ -90,6 +90,7 @@ Platforms that support skills today, plus ready-to-use skill catalogs.
 
 #### Popular Collections
 
+- [Firmable/firmable-api-gtm-starter-kit](https://github.com/Firmable/firmable-api-gtm-starter-kit) - 32 Python and TypeScript recipes for B2B prospecting and account research on the Firmable API, in plan mode by default.
 - [muratcankoylan/Agent-Skills-for-Context-Engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) - A collection of Agent Skills for context engineering (from Anthropic).
 - [Orchestra-Research/AI-research-SKILLs](https://github.com/Orchestra-Research/AI-research-SKILLs) - A collection of AI/ML research and engineering skills.
 - [phuryn/pm-skills](https://github.com/phuryn/pm-skills) - A collection of PM Skills
