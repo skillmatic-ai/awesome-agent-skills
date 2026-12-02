@@ -93,6 +93,7 @@ Platforms that support skills today, plus ready-to-use skill catalogs.
 - [muratcankoylan/Agent-Skills-for-Context-Engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) - A collection of Agent Skills for context engineering (from Anthropic).
 - [Orchestra-Research/AI-research-SKILLs](https://github.com/Orchestra-Research/AI-research-SKILLs) - A collection of AI/ML research and engineering skills.
 - [phuryn/pm-skills](https://github.com/phuryn/pm-skills) - A collection of PM Skills
+- [kitedotnew/kite-agent-plugins](https://github.com/kitedotnew/kite-agent-plugins) - SKILL.md and plugins that let Claude Code, Codex and Cursor design editable UI on a shared Kite canvas.
 
 ### Skill Marketplaces & directories
 
