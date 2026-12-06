@@ -122,6 +122,7 @@ Guides and tools for authoring, validating, and distributing skills.
 - [LangChain Deep Agents](https://github.com/langchain-ai/deepagents) - Framework: Agent harness with a skills-oriented workflow.
 - [IntentKit](https://github.com/crestalnetwork/intentkit) - Framework: Intent-driven agent building.
 - [Agentica](https://github.com/wrtnlabs/agentica) - Framework: TypeScript function-calling utilities for agents.
+- [GPT-6 Prompt · Dovahzul](https://github.com/lonyness/gpt6-prompt-dovahzul) - Skill & Toolkit: Codex-dialect prompt architect with anti-compaction disk ledger, 13 skeletons, and zero-dependency Python prompt linter/reconciler scripts.
 
 ## Phase 4: Benchmarks and Research
 
