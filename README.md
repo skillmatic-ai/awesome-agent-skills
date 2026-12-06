@@ -76,6 +76,8 @@ Platforms that support skills today, plus ready-to-use skill catalogs.
 
 ### Ready-to-Use Skill Libraries
 
+- [Giky API Visual Planner](https://github.com/shisan12323/giky-api-visual-planner) - Gemini CLI skills for planning product imagery and campaign clips with model and cost checks from the public [Giky API catalog](https://gikyapi.com/).
+
 #### Top Picks
 
 - [Anthropic skills](https://github.com/anthropics/skills) - Official skills catalog from Anthropic.
