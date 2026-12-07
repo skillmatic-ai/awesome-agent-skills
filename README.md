@@ -122,6 +122,7 @@ Guides and tools for authoring, validating, and distributing skills.
 - [LangChain Deep Agents](https://github.com/langchain-ai/deepagents) - Framework: Agent harness with a skills-oriented workflow.
 - [IntentKit](https://github.com/crestalnetwork/intentkit) - Framework: Intent-driven agent building.
 - [Agentica](https://github.com/wrtnlabs/agentica) - Framework: TypeScript function-calling utilities for agents.
+- [Agent Primitives (ap)](https://github.com/xgbtxy/ap) - Tool: Single-binary pure-Rust CLI, 38-tool MCP server (`--profile scoped|audit|core|deferred`), and 7 cross-agent `SKILL.md` packages (`atlas`, `baton`, `guard`, `probe`, `recall`, `sieve`, `splice`) with 10-language Tree-sitter AST, SQLite associative recall, FTS5 log compression, and local `ap usage` cache analytics.
 
 ## Phase 4: Benchmarks and Research
 
