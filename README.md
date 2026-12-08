@@ -93,6 +93,7 @@ Platforms that support skills today, plus ready-to-use skill catalogs.
 - [muratcankoylan/Agent-Skills-for-Context-Engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) - A collection of Agent Skills for context engineering (from Anthropic).
 - [Orchestra-Research/AI-research-SKILLs](https://github.com/Orchestra-Research/AI-research-SKILLs) - A collection of AI/ML research and engineering skills.
 - [phuryn/pm-skills](https://github.com/phuryn/pm-skills) - A collection of PM Skills
+- [IMBAwallet/agent-mcp](https://github.com/IMBAwallet/agent-mcp) - Official MIT Agent Skill (`npx skills add IMBAwallet/agent-mcp --skill imba-agent`) and hosted MCP servers for prepaid virtual Visa/Mastercard cards, 150+ country travel eSIMs, and ~20,000 digital gift cards.
 
 ### Skill Marketplaces & directories
 
