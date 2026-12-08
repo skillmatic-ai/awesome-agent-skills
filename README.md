@@ -94,6 +94,10 @@ Platforms that support skills today, plus ready-to-use skill catalogs.
 - [Orchestra-Research/AI-research-SKILLs](https://github.com/Orchestra-Research/AI-research-SKILLs) - A collection of AI/ML research and engineering skills.
 - [phuryn/pm-skills](https://github.com/phuryn/pm-skills) - A collection of PM Skills
 
+#### Service Task Skills
+
+- [FairValid task skills](https://github.com/moonlitnayeem/fairvalid-ai/tree/40cac2883dc74f50f7bc8562b380782c4c6a4379/skills) - Two task skills for email verification and B2B contact discovery through an authenticated hosted MCP service; account and credits required.
+
 ### Skill Marketplaces & directories
 
 - [SkillsMP](https://skillsmp.com/) - Marketplace for discovering and sharing Agent Skills.
