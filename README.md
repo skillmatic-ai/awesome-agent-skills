@@ -93,6 +93,7 @@ Platforms that support skills today, plus ready-to-use skill catalogs.
 - [muratcankoylan/Agent-Skills-for-Context-Engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) - A collection of Agent Skills for context engineering (from Anthropic).
 - [Orchestra-Research/AI-research-SKILLs](https://github.com/Orchestra-Research/AI-research-SKILLs) - A collection of AI/ML research and engineering skills.
 - [phuryn/pm-skills](https://github.com/phuryn/pm-skills) - A collection of PM Skills
+- [Virlo-AI/openshortform](https://github.com/Virlo-AI/openshortform) - OpenShortForm: a free short-form video account audit (no API key) plus 17 Agent Skills for TikTok, Instagram Reels and YouTube Shorts research (breakouts, trend radar, hook banks, sound scouting, scripts and Meta Ad Library watch).
 
 ### Skill Marketplaces & directories
 
