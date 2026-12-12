@@ -93,6 +93,8 @@ Platforms that support skills today, plus ready-to-use skill catalogs.
 - [muratcankoylan/Agent-Skills-for-Context-Engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) - A collection of Agent Skills for context engineering (from Anthropic).
 - [Orchestra-Research/AI-research-SKILLs](https://github.com/Orchestra-Research/AI-research-SKILLs) - A collection of AI/ML research and engineering skills.
 - [phuryn/pm-skills](https://github.com/phuryn/pm-skills) - A collection of PM Skills
+- [FlicLabs/mcpmails-mcp](https://github.com/FlicLabs/mcpmails-mcp) - Physical USPS mail (`mcpmails-physical`), direct-mail QR ABM (`mcpmails-hyper-abm`), and custom merch negotiation (`mcpmails-bespoke-negotiator`) skills backed by Streamable HTTP MCP (`https://mcpmails.com/mcp`) and HTTP x402 Base USDC.
+
 
 ### Skill Marketplaces & directories
 
