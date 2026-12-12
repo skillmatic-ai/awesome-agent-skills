@@ -93,6 +93,7 @@ Platforms that support skills today, plus ready-to-use skill catalogs.
 - [muratcankoylan/Agent-Skills-for-Context-Engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) - A collection of Agent Skills for context engineering (from Anthropic).
 - [Orchestra-Research/AI-research-SKILLs](https://github.com/Orchestra-Research/AI-research-SKILLs) - A collection of AI/ML research and engineering skills.
 - [phuryn/pm-skills](https://github.com/phuryn/pm-skills) - A collection of PM Skills
+- [FlicLabs/domainsense-mcp](https://github.com/FlicLabs/domainsense-mcp) - Zero-auth Agent Skill and Streamable HTTP MCP server for live IANA RDAP/DNS domain lookups, 1,435+ TLD Atlas, and Verisign DNIB market pulse.
 
 ### Skill Marketplaces & directories
 
