@@ -101,6 +101,7 @@ Platforms that support skills today, plus ready-to-use skill catalogs.
 - [Skillstore](https://skillstore.io/) - Curated marketplace for Agent Skills.
 - [SkillsDirectory](https://www.skillsdirectory.org/) - Directory of popular Agent Skills.
 - [skills.sh](https://skills.sh/) - A directory and leaderboard for Agent Skills.
+- [Cody Skills](https://agentcody.ai/skills) - Public directory of 1,600+ Agent Skills (SKILL.md) for Claude Code, Codex and ChatGPT, with install steps per skill.
 
 ## Phase 3: Build and Integrate
 
