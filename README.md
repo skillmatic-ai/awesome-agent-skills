@@ -93,6 +93,7 @@ Platforms that support skills today, plus ready-to-use skill catalogs.
 - [muratcankoylan/Agent-Skills-for-Context-Engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) - A collection of Agent Skills for context engineering (from Anthropic).
 - [Orchestra-Research/AI-research-SKILLs](https://github.com/Orchestra-Research/AI-research-SKILLs) - A collection of AI/ML research and engineering skills.
 - [phuryn/pm-skills](https://github.com/phuryn/pm-skills) - A collection of PM Skills
+- [healthvietnam/healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com) - 5 evidence-based clinical & nutrition SKILL.md skills backed by a zero-auth Remote MCP server and a 15-language health reference directory.
 
 ### Skill Marketplaces & directories
 
