@@ -122,7 +122,7 @@ Guides and tools for authoring, validating, and distributing skills.
 - [LangChain Deep Agents](https://github.com/langchain-ai/deepagents) - Framework: Agent harness with a skills-oriented workflow.
 - [IntentKit](https://github.com/crestalnetwork/intentkit) - Framework: Intent-driven agent building.
 - [Agentica](https://github.com/wrtnlabs/agentica) - Framework: TypeScript function-calling utilities for agents.
-- [Grip](https://github.com/DO-SAY-GO/grip-plugin/tree/main/plugins/grip/skills/gripui) - Tool: Browser automation skill and stdio MCP server for local Chrome (CDP) and Firefox (WebDriver BiDi), using structured page state and numbered action refs. The plugin is free but needs the `gripui` binary and a paid license from DOSAYGO ($79/yr Solo Dev, $499/yr Pro Runner; no free tier; [pricing](https://gripui.com/go/gh-skillmatic-skills?to=pricing)).
+- [Grip](https://github.com/DO-SAY-GO/grip-plugin/tree/main/plugins/grip/skills/gripui) - Tool: Browser automation skill and stdio MCP server for local Chrome (CDP) and Firefox (WebDriver BiDi), using structured page state and numbered action refs. The plugin is free but needs the `gripui` binary and a paid license from DOSAYGO ($129/yr Solo Dev, $499/yr Pro Runner; no free tier; [pricing](https://gripui.com/go/gh-skillmatic-skills?to=pricing)).
 
 ## Phase 4: Benchmarks and Research
 
