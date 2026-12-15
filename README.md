@@ -93,6 +93,7 @@ Platforms that support skills today, plus ready-to-use skill catalogs.
 - [muratcankoylan/Agent-Skills-for-Context-Engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) - A collection of Agent Skills for context engineering (from Anthropic).
 - [Orchestra-Research/AI-research-SKILLs](https://github.com/Orchestra-Research/AI-research-SKILLs) - A collection of AI/ML research and engineering skills.
 - [phuryn/pm-skills](https://github.com/phuryn/pm-skills) - A collection of PM Skills
+- [vaneform/vaneform-mcp](https://github.com/vaneform/vaneform-mcp) - Website traffic & domain intelligence agent skill (`website-traffic-lookup`), CLI, and hosted MCP server (`https://vaneform.com/mcp`).
 
 ### Skill Marketplaces & directories
 
