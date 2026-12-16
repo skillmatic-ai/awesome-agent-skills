@@ -93,6 +93,7 @@ Platforms that support skills today, plus ready-to-use skill catalogs.
 - [muratcankoylan/Agent-Skills-for-Context-Engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) - A collection of Agent Skills for context engineering (from Anthropic).
 - [Orchestra-Research/AI-research-SKILLs](https://github.com/Orchestra-Research/AI-research-SKILLs) - A collection of AI/ML research and engineering skills.
 - [phuryn/pm-skills](https://github.com/phuryn/pm-skills) - A collection of PM Skills
+- [zorizavod/agent-team-skills](https://github.com/zorizavod/agent-team-skills) - Five MIT-licensed Agent Skills for PR code review gates, release preflight, production 5xx triage, Russian SEO/GEO (`llms.txt`) audits, and Telegram bot QA.
 
 ### Skill Marketplaces & directories
 
