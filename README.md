@@ -93,6 +93,7 @@ Platforms that support skills today, plus ready-to-use skill catalogs.
 - [muratcankoylan/Agent-Skills-for-Context-Engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) - A collection of Agent Skills for context engineering (from Anthropic).
 - [Orchestra-Research/AI-research-SKILLs](https://github.com/Orchestra-Research/AI-research-SKILLs) - A collection of AI/ML research and engineering skills.
 - [phuryn/pm-skills](https://github.com/phuryn/pm-skills) - A collection of PM Skills
+- [theguysaccount/giftanalyzer-mcp](https://github.com/theguysaccount/giftanalyzer-mcp) - Agent Skill (`SKILL.md`) and remote Streamable HTTP MCP / HTTP x402 server for checking 2026 holiday shipping cutoffs, previewing live eBay, Etsy, Amazon, and Open Library gifts free, and running paid AI social-profile gift curation.
 
 ### Skill Marketplaces & directories
 
