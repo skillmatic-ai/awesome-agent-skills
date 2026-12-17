@@ -101,6 +101,7 @@ Platforms that support skills today, plus ready-to-use skill catalogs.
 - [Skillstore](https://skillstore.io/) - Curated marketplace for Agent Skills.
 - [SkillsDirectory](https://www.skillsdirectory.org/) - Directory of popular Agent Skills.
 - [skills.sh](https://skills.sh/) - A directory and leaderboard for Agent Skills.
+- [Agent Skills & MCP Security Hub](https://github.com/IteraCompute/agent-skills-mcp) - Security-audited directory of 455 Agent Skills and 284 MCP Servers with static + AI audits, SHA-256 verification, and 128 blocked threats ([web catalog](https://iteracompute.com/skills/)).
 
 ## Phase 3: Build and Integrate
 
