@@ -93,6 +93,7 @@ Platforms that support skills today, plus ready-to-use skill catalogs.
 - [muratcankoylan/Agent-Skills-for-Context-Engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) - A collection of Agent Skills for context engineering (from Anthropic).
 - [Orchestra-Research/AI-research-SKILLs](https://github.com/Orchestra-Research/AI-research-SKILLs) - A collection of AI/ML research and engineering skills.
 - [phuryn/pm-skills](https://github.com/phuryn/pm-skills) - A collection of PM Skills
+- [BullModel/bullmodel-skills](https://github.com/BullModel/bullmodel-skills) - Agent Skill (`SKILL.md`) and live pricing CLI for real-time LLM token rates across 240+ models, $1 cache-aware budgets, and Claude Code / Codex / OpenCode / Cline setup.
 
 ### Skill Marketplaces & directories
 
