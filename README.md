@@ -122,6 +122,7 @@ Guides and tools for authoring, validating, and distributing skills.
 - [LangChain Deep Agents](https://github.com/langchain-ai/deepagents) - Framework: Agent harness with a skills-oriented workflow.
 - [IntentKit](https://github.com/crestalnetwork/intentkit) - Framework: Intent-driven agent building.
 - [Agentica](https://github.com/wrtnlabs/agentica) - Framework: TypeScript function-calling utilities for agents.
+- [Agent Skills Setup](https://github.com/Luckycat133/skills-repo) - Tool: Zero-dependency Agent Skill and CLI to audit (`doctor`), diff, and migrate rules, Skills, MCP configs, and secrets across 90+ AI coding tools without exposing secrets to LLM context.
 
 ## Phase 4: Benchmarks and Research
 
