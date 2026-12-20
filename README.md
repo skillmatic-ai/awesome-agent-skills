@@ -101,6 +101,7 @@ Platforms that support skills today, plus ready-to-use skill catalogs.
 - [Skillstore](https://skillstore.io/) - Curated marketplace for Agent Skills.
 - [SkillsDirectory](https://www.skillsdirectory.org/) - Directory of popular Agent Skills.
 - [skills.sh](https://skills.sh/) - A directory and leaderboard for Agent Skills.
+- [Skills Store (skillstore.fyi)](https://skillstore.fyi) - Chinese-language directory of 696 agent skills with 1,000+ GitHub stars each, with rankings, categories, and copy-paste install prompts; updated weekly.
 
 ## Phase 3: Build and Integrate
 
