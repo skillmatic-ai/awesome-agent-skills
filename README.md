@@ -132,6 +132,7 @@ Evaluation frameworks and deeper technical reading.
 - [huggingface/upskill](https://github.com/huggingface/upskill) - Library: Use Upskill to Generate and evaluate agent skills for code agents.
 - [benchflow-ai/SkillsBench](https://github.com/benchflow-ai/SkillsBench) - Library: Use Benchflow for Measuring skills performance on real workflows.
 - [Practical Guide to Evaluating and Testing Agent Skills](https://www.philschmid.de/testing-skills) - Blog: A guide for testing agent skills
+- [CoreForge 10 Cross-Harness Skill & MCP Evaluation](https://coreforge10.com/whitepaper/) - Whitepaper & Ledger: Empirical multi-harness evaluation (`CF-10 v3.1.0` on macOS Apple M4, with machine-readable ledger and negative controls at `cf10-claims.json`) measuring `SKILL.md` applicability gating and progressive-disclosure 2-tool MCP routing across Claude Code (`330` sessions, no-shell vs. shell), OpenAI Codex CLI (`396` qualification runs), and Google Antigravity.
 
 ### Advanced Engineering
 
