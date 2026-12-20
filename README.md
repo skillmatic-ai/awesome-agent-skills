@@ -93,6 +93,7 @@ Platforms that support skills today, plus ready-to-use skill catalogs.
 - [muratcankoylan/Agent-Skills-for-Context-Engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) - A collection of Agent Skills for context engineering (from Anthropic).
 - [Orchestra-Research/AI-research-SKILLs](https://github.com/Orchestra-Research/AI-research-SKILLs) - A collection of AI/ML research and engineering skills.
 - [phuryn/pm-skills](https://github.com/phuryn/pm-skills) - A collection of PM Skills
+- [francis-lhj1994/eu-einvoice-skill](https://github.com/francis-lhj1994/eu-einvoice-skill) - European EN 16931 e-invoicing, ISO 19005-3 PDF/A-3b, EU VAT/Peppol EAS, DATEV EXTF, and SEPA pain.001 compliance skill.
 
 ### Skill Marketplaces & directories
 
