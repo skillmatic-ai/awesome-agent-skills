@@ -101,6 +101,7 @@ Platforms that support skills today, plus ready-to-use skill catalogs.
 - [Skillstore](https://skillstore.io/) - Curated marketplace for Agent Skills.
 - [SkillsDirectory](https://www.skillsdirectory.org/) - Directory of popular Agent Skills.
 - [skills.sh](https://skills.sh/) - A directory and leaderboard for Agent Skills.
+- [SkillHall](https://pipeline-foundry.github.io/SkillHall/) - Open, vendor-free registry of 123 contract-tested `SKILL.md` skills and 31 project bundles with dual SHA-256 pinning, static `/api/v1/` JSON API, and `/llms.txt` ([GitHub](https://github.com/pipeline-foundry/SkillHall)).
 
 ## Phase 3: Build and Integrate
 
