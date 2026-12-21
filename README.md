@@ -133,6 +133,8 @@ Evaluation frameworks and deeper technical reading.
 - [benchflow-ai/SkillsBench](https://github.com/benchflow-ai/SkillsBench) - Library: Use Benchflow for Measuring skills performance on real workflows.
 - [Practical Guide to Evaluating and Testing Agent Skills](https://www.philschmid.de/testing-skills) - Blog: A guide for testing agent skills
 
+
+- [Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent) - A tutor skill with a permission registry and scripted behavior checks; mock models provide positive and negative controls without an API key.
 ### Advanced Engineering
 
 - [Claude Agent Skills: A First Principles Deep Dive](https://leehanchung.github.io/blogs/2025/10/26/claude-skills-deep-dive/) - Article: Detailed architecture analysis.
