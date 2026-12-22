@@ -94,6 +94,8 @@ Platforms that support skills today, plus ready-to-use skill catalogs.
 - [Orchestra-Research/AI-research-SKILLs](https://github.com/Orchestra-Research/AI-research-SKILLs) - A collection of AI/ML research and engineering skills.
 - [phuryn/pm-skills](https://github.com/phuryn/pm-skills) - A collection of PM Skills
 
+- [Tencent/Admuse](https://github.com/Tencent/Admuse) - Tencent's open-source ad-creation skill pack: product photo in, high-performing ad video out (123 samples distilled from winning ads, 119 personas, 80+ effects; tech report on arXiv).
+
 ### Skill Marketplaces & directories
 
 - [SkillsMP](https://skillsmp.com/) - Marketplace for discovering and sharing Agent Skills.
