@@ -94,6 +94,8 @@ Platforms that support skills today, plus ready-to-use skill catalogs.
 - [Orchestra-Research/AI-research-SKILLs](https://github.com/Orchestra-Research/AI-research-SKILLs) - A collection of AI/ML research and engineering skills.
 - [phuryn/pm-skills](https://github.com/phuryn/pm-skills) - A collection of PM Skills
 
+- [ClickHouse/loom skills](https://github.com/ClickHouse/loom/tree/main/skills) - Official coding-agent skills (`loom-memory` and `loom-code`) for persistent code-linked memory and route-then-read code intelligence.
+
 ### Skill Marketplaces & directories
 
 - [SkillsMP](https://skillsmp.com/) - Marketplace for discovering and sharing Agent Skills.
