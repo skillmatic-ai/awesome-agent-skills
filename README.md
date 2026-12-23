@@ -93,6 +93,7 @@ Platforms that support skills today, plus ready-to-use skill catalogs.
 - [muratcankoylan/Agent-Skills-for-Context-Engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) - A collection of Agent Skills for context engineering (from Anthropic).
 - [Orchestra-Research/AI-research-SKILLs](https://github.com/Orchestra-Research/AI-research-SKILLs) - A collection of AI/ML research and engineering skills.
 - [phuryn/pm-skills](https://github.com/phuryn/pm-skills) - A collection of PM Skills
+- [dmae97/adaptorch-skills](https://github.com/dmae97/adaptorch-skills) - Agent Skills and offline Python stdlib tools for Git-verified test checks, JUnit XML verification, conflict-aware DAG planning, local PR diff guardrails, and claim provenance synthesis.
 
 ### Skill Marketplaces & directories
 
