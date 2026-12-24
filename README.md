@@ -122,6 +122,7 @@ Guides and tools for authoring, validating, and distributing skills.
 - [LangChain Deep Agents](https://github.com/langchain-ai/deepagents) - Framework: Agent harness with a skills-oriented workflow.
 - [IntentKit](https://github.com/crestalnetwork/intentkit) - Framework: Intent-driven agent building.
 - [Agentica](https://github.com/wrtnlabs/agentica) - Framework: TypeScript function-calling utilities for agents.
+- [Papyrus](https://github.com/panhh0804/papyrus-parser/tree/main/skills/papyrus) - CLI and agent skill for finding passages in local PDFs, citing page numbers and checking figures against spreadsheets and slides.
 
 ## Phase 4: Benchmarks and Research
 
