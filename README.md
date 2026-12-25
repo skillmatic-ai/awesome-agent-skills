@@ -90,6 +90,7 @@ Platforms that support skills today, plus ready-to-use skill catalogs.
 
 #### Popular Collections
 
+- [AI Agents - Complete - Reference](https://github.com/dreamscape-studio/ai-agents-complete-reference) - Unofficial MIT collection of 4,216 agent skills plus complete references for Muse and 31 personal AI agents, with prompts, templates, scripts and a searchable catalog.
 - [muratcankoylan/Agent-Skills-for-Context-Engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) - A collection of Agent Skills for context engineering (from Anthropic).
 - [Orchestra-Research/AI-research-SKILLs](https://github.com/Orchestra-Research/AI-research-SKILLs) - A collection of AI/ML research and engineering skills.
 - [phuryn/pm-skills](https://github.com/phuryn/pm-skills) - A collection of PM Skills
