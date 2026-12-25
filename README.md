@@ -93,6 +93,7 @@ Platforms that support skills today, plus ready-to-use skill catalogs.
 - [muratcankoylan/Agent-Skills-for-Context-Engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) - A collection of Agent Skills for context engineering (from Anthropic).
 - [Orchestra-Research/AI-research-SKILLs](https://github.com/Orchestra-Research/AI-research-SKILLs) - A collection of AI/ML research and engineering skills.
 - [phuryn/pm-skills](https://github.com/phuryn/pm-skills) - A collection of PM Skills
+- [neulume/neulume-ocr-mcp](https://github.com/neulume/neulume-ocr-mcp) - 7 SKILL.md Agent Skills for video hard-subtitle OCR (SRT/WebVTT export, timestamp search) and batch image OCR (up to 1,000 files, JSONL/XLSX export), backed by a local stdio MCP server.
 
 ### Skill Marketplaces & directories
 
