@@ -93,6 +93,7 @@ Platforms that support skills today, plus ready-to-use skill catalogs.
 - [muratcankoylan/Agent-Skills-for-Context-Engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) - A collection of Agent Skills for context engineering (from Anthropic).
 - [Orchestra-Research/AI-research-SKILLs](https://github.com/Orchestra-Research/AI-research-SKILLs) - A collection of AI/ML research and engineering skills.
 - [phuryn/pm-skills](https://github.com/phuryn/pm-skills) - A collection of PM Skills
+- [BumpIntoPresent/bump-tools-mcp](https://github.com/BumpIntoPresent/bump-tools-mcp) - 8 modular Agent Skills and Streamable HTTP MCP server exposing 36 free non-AI audio mastering, LUFS, cover art, stem prep, royalty CSV audit, mix QC, DJ/stage rig, tuner, and MIDI tools.
 
 ### Skill Marketplaces & directories
 
