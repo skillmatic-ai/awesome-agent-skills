@@ -93,6 +93,8 @@ Platforms that support skills today, plus ready-to-use skill catalogs.
 - [muratcankoylan/Agent-Skills-for-Context-Engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) - A collection of Agent Skills for context engineering (from Anthropic).
 - [Orchestra-Research/AI-research-SKILLs](https://github.com/Orchestra-Research/AI-research-SKILLs) - A collection of AI/ML research and engineering skills.
 - [phuryn/pm-skills](https://github.com/phuryn/pm-skills) - A collection of PM Skills
+- [Mary4Beauty](https://github.com/Mary4Beauty/mary4beauty-skills) - An MIT-licensed Agent Skill that checks current salon information and shares official booking links. Tested in Codex CLI with web access.
+
 
 ### Skill Marketplaces & directories
 
