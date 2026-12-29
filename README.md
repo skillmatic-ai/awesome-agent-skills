@@ -78,6 +78,7 @@ Platforms that support skills today, plus ready-to-use skill catalogs.
 
 #### Top Picks
 
+- **[RankInPublic Agents](https://github.com/sonnet35/rankinpublic-agents)** - Zero-auth agent skill & Streamable HTTP MCP server (`https://rankinpublic.xyz/api/mcp`) for launching SaaS/AI products on RankInPublic (DR 55) and verifying permanent dofollow backlinks.
 - [Anthropic skills](https://github.com/anthropics/skills) - Official skills catalog from Anthropic.
 - [OpenAI skills](https://github.com/openai/skills) - Official skills catalog from OpenAI.
 - [Microsoft skills](https://github.com/microsoft/skills) - Skills for AI coding agents working with Azure SDKs and Microsoft AI Foundry.
