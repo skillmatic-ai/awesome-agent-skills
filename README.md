@@ -139,6 +139,7 @@ Evaluation frameworks and deeper technical reading.
 - [I finally CRACKED Claude Agent Skills](https://www.youtube.com/watch?v=kFpLzCVLA20) - Video: Comparison of Skills, MCP, and subagents.
 - [Claude Agent Skills](https://www.youtube.com/watch?v=9XaprFRNTlc) - Video: One-hour deep dive into domain-specific usage.
 - [muratcankoylan/Agent-Skills-for-Context-Engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) - Repository: Context-engineering reference materials.
+- [Daily Game Toolkit](https://github.com/diaozxin007/daily-game-toolkit/tree/main/skills/daily-game-builder) - Repository: A [Daily List](https://dailylist.games/) trivia skill that downloads question packs on demand and checks them against a pinned manifest.
 - [jakedahn/pomodoro](https://github.com/jakedahn/pomodoro) - Repository: System skill pattern reference.
 - [yzfly/Mind-Cloning-Engineering](https://github.com/yzfly/Mind-Cloning-Engineering) - Repository: Techniques for building reusable skill knowledge.
 
