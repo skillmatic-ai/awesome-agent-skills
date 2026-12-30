@@ -122,6 +122,7 @@ Guides and tools for authoring, validating, and distributing skills.
 - [LangChain Deep Agents](https://github.com/langchain-ai/deepagents) - Framework: Agent harness with a skills-oriented workflow.
 - [IntentKit](https://github.com/crestalnetwork/intentkit) - Framework: Intent-driven agent building.
 - [Agentica](https://github.com/wrtnlabs/agentica) - Framework: TypeScript function-calling utilities for agents.
+- [ward](https://github.com/whereisdw/ward) - Tool: Read-only local Rust CLI and agent skill that audits Claude Code and Codex session logs for secret leaks, destructive commands, and outbound calls.
 
 ## Phase 4: Benchmarks and Research
 
