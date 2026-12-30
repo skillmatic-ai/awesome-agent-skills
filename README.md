@@ -93,6 +93,7 @@ Platforms that support skills today, plus ready-to-use skill catalogs.
 - [muratcankoylan/Agent-Skills-for-Context-Engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) - A collection of Agent Skills for context engineering (from Anthropic).
 - [Orchestra-Research/AI-research-SKILLs](https://github.com/Orchestra-Research/AI-research-SKILLs) - A collection of AI/ML research and engineering skills.
 - [phuryn/pm-skills](https://github.com/phuryn/pm-skills) - A collection of PM Skills
+- **[Synter Ads Plugin & Skills](https://github.com/Synter-Media-AI/plugin)** - 206 MIT-licensed paid media and marketing analytics skills plus 120 read-only MCP tools spanning 30+ ad platforms (Google Ads, Meta, LinkedIn, Reddit, TikTok, X, Amazon), GA4, Shopify, and CRMs.
 
 ### Skill Marketplaces & directories
 
