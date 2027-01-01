@@ -190,3 +190,4 @@ The most common approach is to version skills in Git (in a shared repo) and let 
 ## Contributing
 
 Please read our [contribution guidelines](contributing.md) before submitting changes.
+- [flagos-ai/skills](https://github.com/flagos-ai/skills) - Multi-chip AI inference skills for model migration, kernel generation, verification, and performance testing.
