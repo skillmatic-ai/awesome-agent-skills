@@ -93,6 +93,8 @@ Platforms that support skills today, plus ready-to-use skill catalogs.
 - [muratcankoylan/Agent-Skills-for-Context-Engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) - A collection of Agent Skills for context engineering (from Anthropic).
 - [Orchestra-Research/AI-research-SKILLs](https://github.com/Orchestra-Research/AI-research-SKILLs) - A collection of AI/ML research and engineering skills.
 - [phuryn/pm-skills](https://github.com/phuryn/pm-skills) - A collection of PM Skills
+- [qiayanai/formpine-workflows](https://github.com/qiayanai/formpine-workflows) - Three skills for waitlists, contact forms and surveys with local previews.
+- [qiayanai/chatpine-workflows](https://github.com/qiayanai/chatpine-workflows) - Three skills for FAQ chatbots, support handoff and live chat installation.
 
 ### Skill Marketplaces & directories
 
