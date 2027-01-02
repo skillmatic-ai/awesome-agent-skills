@@ -101,6 +101,7 @@ Platforms that support skills today, plus ready-to-use skill catalogs.
 - [Skillstore](https://skillstore.io/) - Curated marketplace for Agent Skills.
 - [SkillsDirectory](https://www.skillsdirectory.org/) - Directory of popular Agent Skills.
 - [skills.sh](https://skills.sh/) - A directory and leaderboard for Agent Skills.
+- [Artificial Persona Marketplace](https://artificialpersona.org/marketplace) - Open marketplace mirroring 488+ open-source skills, plugins, MCP servers, and shareable personas with public usage statistics (`/stats`).
 
 ## Phase 3: Build and Integrate
 
